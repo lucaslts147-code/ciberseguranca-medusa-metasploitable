@@ -2,13 +2,13 @@
 
 Projeto acadêmico da **Digital Innovation One (DIO)** sobre reconhecimento de serviços, autenticação e medidas defensivas em um laboratório virtual autorizado.
 
-> **Escopo ético:** as atividades documentadas devem ocorrer somente em máquinas próprias, isoladas e autorizadas. Este repositório não publica senhas, listas de credenciais nem instruções operacionais de tentativa de acesso. Partes das capturas foram ocultadas para proteger esses dados.
+> **Escopo ético:** as atividades documentadas devem ocorrer somente em máquinas próprias, isoladas e autorizadas. Este repositório não publica senhas, listas de credenciais nem instruções operacionais de tentativa de acesso. Capturas que contenham dados sensíveis devem ser protegidas antes da publicação.
 
 ## Objetivos
 - Documentar o ambiente virtual de estudo.
 - Registrar o reconhecimento de serviços no laboratório.
-- Relacionar autenticação SMB/FTP e aplicação web DVWA aos riscos de segurança.
-- Apresentar evidências visuais com informações sensíveis ocultadas.
+- Relacionar os serviços observados e a aplicação DVWA aos riscos de segurança.
+- Apresentar evidências visuais sem expor credenciais.
 - Identificar medidas de prevenção e aprendizados.
 
 ## Ambiente descrito no material
@@ -21,27 +21,30 @@ Projeto acadêmico da **Digital Innovation One (DIO)** sobre reconhecimento de s
 | Medusa | Ferramenta estudada no tema de auditoria de autenticação |
 | Nmap | Reconhecimento de serviços |
 
-A configuração de rede e os endereços privados não são reproduzidos aqui. Consulte as configurações originais do seu laboratório, sem publicar informações que possam identificar redes ou sistemas pessoais.
+Registre versões e configurações somente quando puder confirmá-las no ambiente utilizado. Não publique endereços, credenciais ou detalhes de redes pessoais.
 
-## Evidências
-As capturas de tela fornecidas no pacote original estão organizadas em `images/`. Algumas imagens tiveram regiões inteiras ocultadas porque exibiam nomes de contas, senhas candidatas, comandos de teste ou resultados de autenticação. **Não tente recuperar nem republicar esses dados.**
+## Evidências visuais
 
-| Arquivo | Descrição |
+**As 11 capturas de tela ainda precisam ser adicionadas à pasta `images/`.** Os links abaixo são a relação dos nomes esperados; eles só funcionarão depois que os arquivos forem enviados.
+
+| Arquivo esperado | Descrição |
 |---|---|
-| [01 — Ambiente Kali](images/01-ambiente-kali.png) | Tela do ambiente de análise |
-| [02 — Reconhecimento inicial](images/02-reconhecimento-inicial.png) | Registro visual do reconhecimento |
-| [03 — Varredura de serviços](images/03-varredura-servicos.png) | Evidência de identificação de serviços |
-| [04 — Serviços identificados](images/04-servicos-identificados.png) | Resumo visual dos serviços observados |
-| [05 — Evidência SMB redigida](images/05-teste-smb-resultado-redigido.png) | Captura com dados sensíveis ocultados |
-| [06 — Validação FTP redigida](images/06-validacao-smb-redigida.png) | Captura com conteúdo de autenticação ocultado |
-| [07 — Login DVWA](images/07-dvwa-login.png) | Página de autenticação da aplicação |
-| [08 — Painel DVWA](images/08-dvwa-painel.png) | Interface da aplicação no laboratório |
-| [09 — Preparação redigida](images/09-preparacao-listas-redigida.png) | Comandos e dados sensíveis ocultados |
-| [10 — Saída redigida](images/10-saida-teste-redigida.png) | Resultado e credenciais ocultados |
-| [11 — Configuração redigida](images/11-configuracao-smb-redigida.png) | Conteúdo sensível ocultado |
+| `01-ambiente-kali.png` | Ambiente de análise |
+| `02-reconhecimento-inicial.png` | Registro visual do reconhecimento |
+| `03-varredura-servicos.png` | Identificação de serviços |
+| `04-servicos-identificados.png` | Resumo dos serviços observados |
+| `05-teste-smb-resultado-redigido.png` | Captura SMB com dados sensíveis ocultados |
+| `06-validacao-smb-redigida.png` | Captura de validação com conteúdo sensível ocultado |
+| `07-dvwa-login.png` | Página de autenticação da aplicação |
+| `08-dvwa-painel.png` | Interface da aplicação no laboratório |
+| `09-preparacao-listas-redigida.png` | Preparação com conteúdo sensível ocultado |
+| `10-saida-teste-redigida.png` | Saída com dados sensíveis ocultados |
+| `11-configuracao-smb-redigida.png` | Configuração com conteúdo sensível ocultado |
 
-## O que foi observado
-O material visual registra etapas de preparação do ambiente, reconhecimento de serviços, observação da aplicação DVWA e atividades relacionadas a autenticação. Os resultados detalhados foram deliberadamente omitidos para não expor credenciais. O pacote não comprova, por si só, todas as etapas solicitadas no desafio; por isso, a seção de FTP e os resultados devem ser descritos com base no que o aluno efetivamente executou e consegue confirmar.
+Não publique fotos do caderno, senhas, tokens, nomes de contas ou resultados de autenticação que possam expor credenciais. Use somente cópias revisadas e protegidas.
+
+## O que foi documentado
+O material escrito descreve a preparação do ambiente, o reconhecimento de serviços, a observação da aplicação DVWA e o estudo de autenticação. O relatório e o diário devem ser completados com as observações que o aluno realmente confirmou durante a prática. Não declare uma etapa como concluída sem evidência correspondente.
 
 ## Recomendações defensivas
 - Usar senhas longas, exclusivas e não reutilizadas.
@@ -49,19 +52,25 @@ O material visual registra etapas de preparação do ambiente, reconhecimento de
 - Aplicar limitação de tentativas e atrasos progressivos.
 - Monitorar falhas de autenticação e padrões anormais.
 - Desabilitar contas e serviços desnecessários.
-- Restringir SMB e FTP a redes e usuários autorizados.
+- Restringir serviços a redes e usuários autorizados.
 - Preferir protocolos criptografados e manter os sistemas atualizados.
 
 ## Estrutura
 ```text
 .
 ├── README.md
-├── images/                 # Capturas do laboratório, com dados sensíveis ocultados
+├── .gitignore
+├── images/                 # Capturas pendentes de envio, após revisão de segurança
 ├── docs/
 │   ├── diario-de-laboratorio.md
-│   └── relatorio-final.md
-├── evidencias/             # Índice inicial de evidências
-└── relatorio/              # Modelos complementares
+│   ├── relatorio-final.md
+│   └── como-finalizar-entrega.md
+├── evidencias/
+│   ├── README.md
+│   └── indice.md
+└── relatorio/
+    ├── README.md
+    └── relatorio-final.md
 ```
 
 ## Referências
