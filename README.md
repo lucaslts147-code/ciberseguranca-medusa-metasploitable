@@ -1,50 +1,76 @@
-# Projeto de Laboratório: Kali Linux, Medusa e Metasploitable
+# Auditoria de autenticação em laboratório — Kali Linux, Medusa e Metasploitable
 
-## Objetivo
-Documentar uma atividade acadêmica de laboratório sobre autenticação e segurança de senhas, utilizando um ambiente isolado e autorizado com Kali Linux e Metasploitable.
+Projeto acadêmico da **Digital Innovation One (DIO)** sobre reconhecimento de serviços, autenticação e medidas defensivas em um laboratório virtual autorizado.
 
-## Aviso de segurança
-Todas as atividades deste projeto devem ocorrer exclusivamente em máquinas virtuais próprias, isoladas e configuradas para estudo. Não utilize técnicas ou ferramentas contra sistemas, contas, redes ou serviços de terceiros.
+> **Escopo ético:** as atividades documentadas devem ocorrer somente em máquinas próprias, isoladas e autorizadas. Este repositório não publica senhas, listas de credenciais nem instruções operacionais de tentativa de acesso. Partes das capturas foram ocultadas para proteger esses dados.
 
-## Ambiente utilizado
-- **Sistema de testes:** Kali Linux
-- **Máquina vulnerável de laboratório:** Metasploitable
-- **Ferramenta estudada:** Medusa
-- **Finalidade:** aprendizado, observação e documentação dos riscos relacionados à autenticação.
+## Objetivos
+- Documentar o ambiente virtual de estudo.
+- Registrar o reconhecimento de serviços no laboratório.
+- Relacionar autenticação SMB/FTP e aplicação web DVWA aos riscos de segurança.
+- Apresentar evidências visuais com informações sensíveis ocultadas.
+- Identificar medidas de prevenção e aprendizados.
 
-## Etapas do projeto
-1. Preparação do ambiente virtual de laboratório.
-2. Identificação das máquinas e verificação da conectividade dentro da rede isolada.
-3. Estudo da ferramenta Medusa e de sua finalidade.
-4. Execução controlada da atividade proposta pelo professor, somente no alvo de laboratório autorizado.
-5. Registro dos resultados e análise das medidas de proteção.
-6. Organização das evidências e conclusão.
+## Ambiente descrito no material
+| Componente | Finalidade |
+|---|---|
+| Kali Linux | Sistema utilizado na atividade |
+| Metasploitable 2 | Máquina vulnerável de laboratório |
+| DVWA | Aplicação web intencionalmente vulnerável |
+| VirtualBox | Virtualização |
+| Medusa | Ferramenta estudada no tema de auditoria de autenticação |
+| Nmap | Reconhecimento de serviços |
+
+A configuração de rede e os endereços privados não são reproduzidos aqui. Consulte as configurações originais do seu laboratório, sem publicar informações que possam identificar redes ou sistemas pessoais.
 
 ## Evidências
-As capturas de tela da atividade serão adicionadas à pasta `evidencias/`, em ordem, com uma breve legenda explicando cada etapa.
+As capturas de tela fornecidas no pacote original estão organizadas em `images/`. Algumas imagens tiveram regiões inteiras ocultadas porque exibiam nomes de contas, senhas candidatas, comandos de teste ou resultados de autenticação. **Não tente recuperar nem republicar esses dados.**
 
-> **Pendente:** inserir as capturas de tela originais do laboratório e completar os resultados observados.
+| Arquivo | Descrição |
+|---|---|
+| [01 — Ambiente Kali](images/01-ambiente-kali.png) | Tela do ambiente de análise |
+| [02 — Reconhecimento inicial](images/02-reconhecimento-inicial.png) | Registro visual do reconhecimento |
+| [03 — Varredura de serviços](images/03-varredura-servicos.png) | Evidência de identificação de serviços |
+| [04 — Serviços identificados](images/04-servicos-identificados.png) | Resumo visual dos serviços observados |
+| [05 — Evidência SMB redigida](images/05-teste-smb-resultado-redigido.png) | Captura com dados sensíveis ocultados |
+| [06 — Validação FTP redigida](images/06-validacao-smb-redigida.png) | Captura com conteúdo de autenticação ocultado |
+| [07 — Login DVWA](images/07-dvwa-login.png) | Página de autenticação da aplicação |
+| [08 — Painel DVWA](images/08-dvwa-painel.png) | Interface da aplicação no laboratório |
+| [09 — Preparação redigida](images/09-preparacao-listas-redigida.png) | Comandos e dados sensíveis ocultados |
+| [10 — Saída redigida](images/10-saida-teste-redigida.png) | Resultado e credenciais ocultados |
+| [11 — Configuração redigida](images/11-configuracao-smb-redigida.png) | Conteúdo sensível ocultado |
 
-## Aprendizados e medidas de prevenção
-- Utilizar senhas fortes, únicas e não reutilizadas.
-- Aplicar autenticação multifator sempre que possível.
-- Limitar tentativas de autenticação e implementar atrasos progressivos.
-- Monitorar e registrar tentativas de acesso.
-- Desativar serviços desnecessários e manter sistemas atualizados.
-- Restringir o acesso aos serviços por firewall e segmentação de rede.
+## O que foi observado
+O material visual registra etapas de preparação do ambiente, reconhecimento de serviços, observação da aplicação DVWA e atividades relacionadas a autenticação. Os resultados detalhados foram deliberadamente omitidos para não expor credenciais. O pacote não comprova, por si só, todas as etapas solicitadas no desafio; por isso, a seção de FTP e os resultados devem ser descritos com base no que o aluno efetivamente executou e consegue confirmar.
 
-## Estrutura do repositório
+## Recomendações defensivas
+- Usar senhas longas, exclusivas e não reutilizadas.
+- Ativar autenticação multifator quando disponível.
+- Aplicar limitação de tentativas e atrasos progressivos.
+- Monitorar falhas de autenticação e padrões anormais.
+- Desabilitar contas e serviços desnecessários.
+- Restringir SMB e FTP a redes e usuários autorizados.
+- Preferir protocolos criptografados e manter os sistemas atualizados.
+
+## Estrutura
 ```text
 .
 ├── README.md
-├── evidencias/
-│   └── README.md
-└── relatorio/
-    └── README.md
+├── images/                 # Capturas do laboratório, com dados sensíveis ocultados
+├── docs/
+│   ├── diario-de-laboratorio.md
+│   └── relatorio-final.md
+├── evidencias/             # Índice inicial de evidências
+└── relatorio/              # Modelos complementares
 ```
 
-## Autor
-Lucas Teles
+## Referências
+- [Kali Linux — documentação oficial](https://www.kali.org/docs/)
+- [Metasploitable 2 — Rapid7](https://docs.rapid7.com/metasploit/metasploitable-2/)
+- [DVWA — projeto oficial](https://github.com/digininja/DVWA)
+- [Nmap — documentação](https://nmap.org/book/)
+- [GitHub — documentação](https://docs.github.com/pt)
 
-## Observação acadêmica
-Este repositório é destinado à documentação educacional de um laboratório controlado. Os resultados devem refletir apenas o que foi efetivamente realizado e observado pelo autor.
+**Autor:** Lucas Teles  
+**Plataforma:** Digital Innovation One (DIO)  
+**Tema:** Segurança da informação — auditoria de autenticação em laboratório
