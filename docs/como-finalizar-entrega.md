@@ -4,25 +4,33 @@
 https://github.com/lucaslts147-code/ciberseguranca-medusa-metasploitable
 
 ## O que já está organizado
-- README principal com apresentação, estrutura, objetivos e referências.
+- README principal com objetivos, ambiente, recomendações e referências.
 - Relatório final em `docs/relatorio-final.md`.
-- Diário do laboratório em `docs/diario-de-laboratorio.md`.
+- Diário de laboratório em `docs/diario-de-laboratorio.md`.
 - Índices e orientações para as evidências.
+- Estrutura de pastas para imagens e relatórios.
 
-## Etapa pendente: imagens
-A pasta `images/` ainda contém apenas o arquivo de orientação. As 11 capturas precisam ser enviadas pelo navegador do GitHub para que apareçam no repositório.
+## Pendência: adicionar as capturas de tela
 
-1. Abra o repositório no link acima.
-2. Entre na pasta `images`.
-3. Clique em **Add file** e depois em **Upload files**.
-4. Selecione as 11 imagens da pasta `images` do pacote preparado.
-5. Confira os nomes e clique em **Commit changes**.
+Na última conferência, a pasta `images/` continha somente o arquivo README de orientação. As 11 imagens não estavam no repositório.
 
-## Segurança das evidências
-As capturas podem demonstrar o ambiente de laboratório, mas não publique senhas, credenciais reutilizáveis, tokens ou dados de autenticação. Se uma captura original mostrar esses dados, mantenha-a para consulta privada e use uma cópia protegida na versão pública.
+1. Reúna as capturas originais do laboratório.
+2. Revise cada imagem antes de publicar.
+3. Oculte completamente senhas, tokens, nomes de contas e outros dados de autenticação.
+4. Não inclua fotos do caderno.
+5. Envie somente as cópias revisadas para a pasta `images/`.
+6. Confira se os 11 arquivos aparecem no GitHub e se os nomes correspondem à tabela do README.
 
-## Antes de enviar o link à DIO
-- Abra o README e confira se ele carrega corretamente.
-- Abra o relatório e o diário.
-- Depois de enviar as imagens, confira se as 11 aparecem na pasta `images/`.
-- Copie o link do repositório e cole na plataforma da DIO, no campo de entrega do desafio.
+Se não tiver mais as cópias protegidas, será necessário recuperar as imagens originais e revisá-las novamente. Não publique capturas que revelem credenciais.
+
+## Revisão acadêmica antes da entrega
+- Preencha data, versões e configuração somente com dados que você confirmou.
+- Complete o diário com o que realmente fez e observou.
+- Complete a conclusão do relatório com seus próprios aprendizados.
+- Não afirme que uma etapa foi realizada se não tiver certeza.
+- Abra os documentos no GitHub e confira a formatação.
+
+## Entrega
+Quando as imagens estiverem publicadas e os campos pessoais do relatório estiverem completos, copie o endereço do repositório e cole no campo de entrega do desafio na DIO:
+
+https://github.com/lucaslts147-code/ciberseguranca-medusa-metasploitable
